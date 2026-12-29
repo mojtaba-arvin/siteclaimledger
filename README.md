@@ -1,4 +1,28 @@
-# GitHub Repository Bootstrap
+# SiteClaimLedger
+
+**Status: candidate — product readiness is deferred.**
+
+SiteClaimLedger is a proposed construction decision-record workspace for preserving meetings, approvals, rationale, drawing revisions, scope changes, accountable owners, and schedule/cost impacts as traceable project evidence. The concept is intended to improve the completeness and traceability of project records; it does not guarantee fewer disputes or determine legal liability.
+
+This repository is a prepared engineering foundation only. It does not manage construction contracts, approve changes, certify evidence, determine claims, or provide legal advice. No customer project, contract corpus, document rights, validated workflow, or production integration is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and direct evidence for distinct construction owner, contractor, designer, and project-manager workflows.
+- A defined project/contract model, record ownership, approval authority, and lifecycle for meetings, decisions, drawings, change orders, and claims evidence.
+- Clear legal boundaries for electronic records, signatures, retention, admissibility, contract interpretation, and jurisdiction-specific obligations.
+- Data rights for drawings, contracts, correspondence, site photos, and personal information; privacy, access controls, tenant isolation, retention/deletion, export, and audit.
+- Provenance and immutability rules, trusted timestamps, revision links, correction history, and tamper-evidence requirements.
+- Human approval and explicit responsibility for decisions; no automated legal conclusions or claims adjudication.
+- Representative permissioned project fixtures, traceability tests, access/security tests, failure cases, reproducible acceptance, and independent user validation.
+- Evidence of non-overlap with document, knowledge, workflow, and governance capabilities, plus an approved distribution/support/naming strategy.
+
+**Naming status:** SiteClaimLedger is a provisional planning identity, not trademark-cleared.
+
+Do not use this repository as legal advice, a contract interpretation service, or proof of legal admissibility. No dispute reduction, legal sufficiency, or claims outcome is guaranteed.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
